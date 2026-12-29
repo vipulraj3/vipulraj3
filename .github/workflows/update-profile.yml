@@ -1,0 +1,46 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 1 * * *" # every day at 06:47 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw the contribution snake
+        uses: Platane/snk/svg-only@v3
+        continue-on-error: true
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?color_snake=#0176d3&color_dots=#ebedf0,#cfe9fe,#90d0fe,#1b96ff,#014486
+            assets/snake-dark.svg?color_snake=#57a3fd&color_dots=#161b22,#032d60,#014486,#0176d3,#90d0fe
+
+      - name: Refresh photo, stats and activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/update_profile.py
+
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git diff --cached --quiet && exit 0
+          git commit -m "Update profile"
+          git pull --rebase
+          git push
