@@ -80,6 +80,8 @@ A Salesforce app for a real estate business, covering properties, sales offices,
 | :-- | :-- | :-- |
 | [**JobPipeline**](https://github.com/vipulraj3/JobPipeline) | Revise README for improved clarity and detail | 18 Dec 2026 |
 | [**vipul-portfolio**](https://github.com/vipulraj3/vipul-portfolio) | Build Salesforce developer portfolio | 24 Nov 2026 |
+| [**skills-introduction-to-github**](https://github.com/vipulraj3/skills-introduction-to-github) | Update to 1 in STEP and README.md | 06 Mar 2025 |
+| [**Ivipulshrivastava**](https://github.com/vipulraj3/Ivipulshrivastava) | Merge remote-tracking branch 'origin/main' | 18 Apr 2025 |
 <!-- ACTIVITY:END -->
 
 ## GitHub stats
