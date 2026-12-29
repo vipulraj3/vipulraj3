@@ -16,10 +16,9 @@ I'm a **Salesforce Certified Administrator** and computer science graduate from 
 
 ### [JAMS: Job Application Management System](https://github.com/vipulraj3/JobPipeline)
 
-<a href="https://github.com/vipulraj3/JobPipeline"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/jams-dark.svg">
-  <img src="assets/jams-light.svg" width="100%" alt="JAMS project card: job APIs, daily search, resume match, pipeline, follow-ups, interviews">
-</picture></a>
+<p>
+  <a href="https://github.com/vipulraj3/JobPipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/jams-dark.svg"><img src="assets/jams-light.svg" width="100%" alt="JAMS project card: job APIs, daily search, resume match, pipeline, follow-ups, interviews"></picture></a>
+</p>
 
 I run my own job hunt inside Salesforce with this app. It collects openings from four job APIs, scores each one against my resume, and tracks emails, replies, follow-ups and interviews.
 
