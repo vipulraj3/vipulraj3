@@ -1,13 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Vipul Raj, Salesforce Developer, open to Salesforce roles">
+  <img src="assets/header-light.svg" width="100%" alt="Vipul Raj, Salesforce Developer in India, Certified Administrator (ADM 201), open to Salesforce roles">
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vipulraj3/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://www.salesforce.com/trailblazer/vipulraj3"><b>Trailblazer</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/vipulraj3/vipul-portfolio"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="mailto:rajvipul74@gmail.com"><b>rajvipul74@gmail.com</b></a>
+  <a href="mailto:rajvipul74@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="38" alt="Email me"></picture></a>
+  <a href="https://www.linkedin.com/in/vipulraj3/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="38" alt="LinkedIn"></picture></a>
+  <a href="https://www.salesforce.com/trailblazer/vipulraj3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-trailblazer-dark.svg"><img src="assets/button-trailblazer-light.svg" height="38" alt="Trailblazer"></picture></a>
+  <a href="https://orgfarm-f2faab4679-dev-ed.develop.my.site.com/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="38" alt="Portfolio"></picture></a>
 </p>
 
 I'm a **Salesforce Certified Administrator** and computer science graduate from India. I build on the platform with Apex, Lightning Web Components and Flows, and I'm preparing for Platform Developer I. I'm **open to Salesforce developer and admin roles**.
@@ -16,20 +16,16 @@ I'm a **Salesforce Certified Administrator** and computer science graduate from 
 
 ### [JAMS: Job Application Management System](https://github.com/vipulraj3/JobPipeline)
 
-I run my own job hunt inside Salesforce with this app. It collects openings from four job APIs, scores each one against my resume, and tracks emails, replies, follow-ups and interviews.
+<a href="https://github.com/vipulraj3/JobPipeline"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/jams-dark.svg">
+  <img src="assets/jams-light.svg" width="100%" alt="JAMS project card: job APIs, daily search, resume match, pipeline, follow-ups, interviews">
+</picture></a>
 
-```mermaid
-flowchart LR
-    A[Four job APIs] --> B[Daily job search]
-    B --> C[Resume match score]
-    C --> D[Pipeline board]
-    D --> E[Email drafts and follow-ups]
-    E --> F[Interview tracking]
-```
+I run my own job hunt inside Salesforce with this app. It collects openings from four job APIs, scores each one against my resume, and tracks emails, replies, follow-ups and interviews.
 
 - **Interface:** pipeline and referral Kanban boards, an opening explorer, an interview panel and an operations center
 - **Automation:** five scheduled jobs, including daily job search, Gmail reply checks and follow-up drafts
-- **Safety:** outgoing email stays in test mode until I switch it on, and API keys live in named and external credentials
+- **Safety:** email to real people is off by default, and API secrets are kept in Salesforce credentials or encrypted fields
 - **Quality:** the deploy script runs every test class and stops if any class is under 75% coverage
 
 `Apex` `LWC` `REST integrations` `Named Credentials` `Scheduled jobs` `CI`
@@ -73,23 +69,23 @@ A Salesforce app for a real estate business, covering properties, sales offices,
 | **Programming and web** | JavaScript, Java, Python, SQL, React, REST APIs |
 | **Tools** | Git, GitHub, Salesforce CLI |
 
-## Recent activity
+## Recent work
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/branches-dark.svg">
+  <img src="assets/branches-light.svg" width="100%" alt="Latest projects drawn as git branches, with commit counts and dates">
+</picture>
 
 <!-- ACTIVITY:START -->
 - [**JAMS**](https://github.com/vipulraj3/JobPipeline): Revise README for improved clarity and detail
 - [**vipul-portfolio**](https://github.com/vipulraj3/vipul-portfolio): Build Salesforce developer portfolio
 <!-- ACTIVITY:END -->
 
-## GitHub stats
+## Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="Vipul's GitHub stats and most used languages">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img src="assets/snake-light.svg" width="100%" alt="Snake moving across Vipul's contribution graph">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/blueprint-dark.svg">
+  <img src="assets/blueprint-light.svg" width="100%" alt="Contributions in the last year, drawn as a system blueprint where each active day adds a connected object">
 </picture>
 
 <p align="center">
