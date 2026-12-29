@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="232" viewBox="0 0 860 232" role="img" aria-label="Recent work: vipul-portfolio, 1 commits; JAMS, 66 commits" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<style>@media (prefers-reduced-motion:reduce){.moving{display:none}}</style>
+<rect x=".5" y=".5" width="859" height="231" rx="12" fill="#ffffff" stroke="#c9d7ee"/>
+<path d="M34 194H826" stroke="#032d60" stroke-width="4" stroke-linecap="round"/>
+<text x="34" y="218" font-size="13" fill="#4b5a70">main</text>
+<path d="M58 194C92 194 80 104 116 104H348C384 104 372 194 406 194" fill="none" stroke="#2e844a" stroke-width="4"/>
+<circle class="moving" r="5" fill="#2e844a" opacity="0"><set attributeName="opacity" to="1" begin="0.0s"/><animateMotion dur="6s" begin="0.0s" repeatCount="indefinite" path="M58 194C92 194 80 104 116 104H348C384 104 372 194 406 194"/></circle>
+<circle cx="232.0" cy="104" r="9" fill="#2e844a" stroke="#2e844a" stroke-width="3"/>
+<circle cx="58" cy="194" r="7" fill="#032d60" stroke="#ffffff" stroke-width="2"/>
+<circle cx="406" cy="194" r="7" fill="#032d60" stroke="#ffffff" stroke-width="2"/>
+<text x="232" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#032d60">vipul-portfolio</text>
+<text x="232" y="62" text-anchor="middle" font-size="14" fill="#4b5a70">1 commit this year, latest 24 Nov 2026</text>
+<text x="232" y="142" text-anchor="middle" font-size="14" fill="#032d60">Build Salesforce developer port...</text>
+<path d="M454 194C488 194 476 104 512 104H744C780 104 768 194 802 194" fill="none" stroke="#0176d3" stroke-width="4"/>
+<circle class="moving" r="5" fill="#0176d3" opacity="0"><set attributeName="opacity" to="1" begin="1.5s"/><animateMotion dur="6s" begin="1.5s" repeatCount="indefinite" path="M454 194C488 194 476 104 512 104H744C780 104 768 194 802 194"/></circle>
+<circle cx="524.0" cy="104" r="7" fill="#ffffff" stroke="#0176d3" stroke-width="3"/>
+<circle cx="565.6" cy="104" r="7" fill="#ffffff" stroke="#0176d3" stroke-width="3"/>
+<circle cx="607.2" cy="104" r="7" fill="#ffffff" stroke="#0176d3" stroke-width="3"/>
+<circle cx="648.8" cy="104" r="7" fill="#ffffff" stroke="#0176d3" stroke-width="3"/>
+<circle cx="690.4" cy="104" r="7" fill="#ffffff" stroke="#0176d3" stroke-width="3"/>
+<circle cx="732.0" cy="104" r="9" fill="#0176d3" stroke="#0176d3" stroke-width="3"/>
+<circle cx="454" cy="194" r="7" fill="#032d60" stroke="#ffffff" stroke-width="2"/>
+<circle cx="802" cy="194" r="7" fill="#032d60" stroke="#ffffff" stroke-width="2"/>
+<text x="628" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#032d60">JAMS</text>
+<text x="628" y="62" text-anchor="middle" font-size="14" fill="#4b5a70">66 commits this year, latest 18 Dec 2026</text>
+<text x="628" y="142" text-anchor="middle" font-size="14" fill="#032d60">Revise README for improved clar...</text>
+</svg>
