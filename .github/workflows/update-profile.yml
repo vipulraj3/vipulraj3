@@ -20,16 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Draw the contribution snake
-        uses: Platane/snk/svg-only@v3
-        continue-on-error: true
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            assets/snake-light.svg?color_snake=#0176d3&color_dots=#ebedf0,#cfe9fe,#90d0fe,#1b96ff,#014486
-            assets/snake-dark.svg?color_snake=#57a3fd&color_dots=#161b22,#032d60,#014486,#0176d3,#90d0fe
-
-      - name: Refresh photo, stats and activity
+      - name: Refresh header, branch path and blueprint
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: ${{ github.repository_owner }}
